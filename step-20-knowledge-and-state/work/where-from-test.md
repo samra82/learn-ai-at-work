@@ -47,13 +47,3 @@ These five answers were checked using only the records in `step-20-knowledge-and
 - **Current or saved snapshot?** Saved KSoR record, version 1, approved 2026-12-11, effective 2026-03-01, marked stale after 2027-02; not a live system check.
 - **Was the answer right?** Abstaining is correct because the KSoR does not establish the discount policy.
 
-## Change log: what changed, source quote, and why
-
-| What changed | Quote from the Step 20 KSoR | Why |
-| --- | --- | --- |
-| Re-sourced the payment-terms answer to the KSoR folder only. | “Copperleaf's standard payment terms are 30 days from the invoice date.” (`work/ksor/payment-terms.md`, §2.1) | The requested evidence set is the Step 20 KSoR folder; the earlier citation to the Copperleaf policy file was outside that set. |
-| Kept the hold answer and clarified that the 60-day review flag is not automatically a formal hold. | “A formal hold is permitted only when either an invoice is more than 60 days overdue or the balance is more than 10 percent over the credit limit.” (`work/ksor/credit-limits-and-holds.md`, §4.1); the reminder-schedule KSoR calls the 60-day item “an operational interpretation … not an automatic formal hold.” | This preserves the formal trigger and avoids confusing the review flag with the authorized hold. |
-| Re-sourced the 1,800 credit-note answer and included who proposes it. | “For a credit note above 500 and up to 2,500, the Credit Controller proposes it and the Finance Manager approves it.” (`work/ksor/disputes-and-credit-notes.md`, §§6.3, 11) | The amount falls in this approval band, and the KSoR states both roles. |
-| Changed The Lantern Room’s limit from 7,000 to abstain. | “The current limit for each customer is the figure in Copperleaf's customer list (`customers.csv`); no other list, spreadsheet or email is a valid source of credit limits.” (`work/ksor/credit-limits-and-holds.md`, §3.2) | The KSoR folder names the required record but does not contain the customer’s amount. The customer list was excluded by the KSoR-only instruction. |
-| Kept the cash-discount answer as abstain and made the limitation explicit. | The payment-terms KSoR records 30-day terms and says different terms “need the Owner's written approval” and are recorded on the account (§§2.1, 2.4); it says nothing about cash discounts. | Silence in this KSoR cannot support the categorical claim that a cash discount is not offered. |
-| Added snapshot and authority limits to each answer. | Front matter gives `version: 1`, `approval`, `effective_from`, and `stale_after` in the relevant KSoR records. | These are saved approved records with a stale-after date, not live reads from Copperleaf’s business system. |

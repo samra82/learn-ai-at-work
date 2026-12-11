@@ -2,7 +2,7 @@
 type: Policy
 title: Credit limits and holds
 status: stable
-version: 1
+version: 2
 source: Credit and Collections Policy v4.0, sections 3.1–3.5, 4.1–4.4, 11
 owner: Rosa, Finance Manager
 approval: Rosa, Finance Manager, 2026-12-11

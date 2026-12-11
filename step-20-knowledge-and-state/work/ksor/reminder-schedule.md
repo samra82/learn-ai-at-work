@@ -2,7 +2,7 @@
 type: Policy
 title: Reminder schedule
 status: approved
-version: 1
+version: 2
 source: Credit and Collections Policy v4.0, sections 5.1–5.3, 11
 owner: Rosa, Finance Manager
 approval: Amira, Owner and Managing Director
